@@ -2,7 +2,7 @@
 
 ## 📌 Overview
 
-This project is an intelligent **Medical Chatbot** built باستخدام **Retrieval-Augmented Generation (RAG)**.
+This project is an intelligent **Medical Chatbot** built **Retrieval-Augmented Generation (RAG)**.
 It allows users to ask medical questions and receive **contextual, accurate, and relevant answers** based on a structured medical dataset.
 
 The chatbot combines the power of **LLMs (Large Language Models)** with a **vector database (ChromaDB)** to ensure reliable and context-aware responses.
